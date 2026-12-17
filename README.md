@@ -1,6 +1,6 @@
 # Decision-Threshold Selection vs. Class-Imbalance Correction in CVD Screening (BRFSS 2015) — Code and Results
 
-Supplementary material for the paper *"Decision-threshold selection, not class-imbalance correction or ensembling, determines clinical utility in cardiovascular disease screening: a cost-sensitive benchmark of twelve learners on 253,680 BRFSS respondents"*.
+Supplementary material for the paper *"Threshold selection versus imbalance correction in cardiovascular disease screening: a cost-sensitive benchmark"*.
 This package holds the full code and every result table and figure reported in the paper. Every number can be regenerated from the code.
 
 ## Data

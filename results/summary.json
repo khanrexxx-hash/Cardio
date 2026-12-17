@@ -1,0 +1,28 @@
+{
+  "n": 253680,
+  "n_train": 152208,
+  "n_val": 50736,
+  "n_test": 50736,
+  "prevalence": 0.09418558814254178,
+  "ratio": 9.6171875,
+  "tuned_params": {
+    "colsample_bytree": 0.7975574860733738,
+    "learning_rate": 0.017086523514915443,
+    "max_depth": 10,
+    "min_child_samples": 147,
+    "n_estimators": 491,
+    "num_leaves": 21,
+    "reg_alpha": 0.7651731056383422,
+    "reg_lambda": 0.017070379153059048,
+    "subsample": 0.8170160922219597,
+    "subsample_freq": 1
+  },
+  "tuning_cv_pr_auc": 0.37732335917584875,
+  "weighted_ensemble_members": {
+    "Tuned Cost-Sensitive LightGBM": 0.203,
+    "Cost-Sensitive XGBoost": 0.2011,
+    "Cost-Sensitive LightGBM": 0.2,
+    "Logistic Regression (CW)": 0.198,
+    "Cost-Sensitive SVM": 0.1979
+  }
+}

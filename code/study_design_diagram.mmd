@@ -1,0 +1,12 @@
+flowchart TB
+  A["BRFSS 2015 Heart Disease Health Indicators<br/>253,680 respondents · 21 predictors · prevalence 9.42%"] --> B["Stratified split 60 / 20 / 20"]
+  B --> C["Training set<br/>n = 152,208"]
+  B --> D["Validation set<br/>n = 50,736"]
+  B --> E["Test set<br/>n = 50,736<br/>(used once)"]
+  C --> F["12 learners<br/>LR · LightGBM (std / cost-sensitive / tuned) · XGBoost · CatBoost<br/>RF · Balanced RF · calibrated linear SVM · SMOTE+LightGBM<br/>simple and weighted soft-voting ensembles"]
+  F --> G["Predicted probabilities"]
+  D --> H["Cost-optimal threshold t*<br/>minimise 5·FN + 1·FP"]
+  G --> H
+  H --> I["Evaluation on test set<br/>recall · precision · F1 · ROC-AUC · PR-AUC · Brier · cost<br/>bootstrap CIs · DeLong · paired cost differences"]
+  E --> I
+  I --> J["Clinical analyses<br/>cost-ratio sensitivity · calibration · decision curves<br/>subgroups · SHAP · 5-fold CV with nested threshold selection"]
